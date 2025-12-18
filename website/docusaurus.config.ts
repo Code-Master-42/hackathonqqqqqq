@@ -84,7 +84,7 @@ const config: Config = {
           label: 'Chapters',
         },
         {
-          href: 'https://github.com/Aqsa-Memon',
+          href: 'https://github.com/Code-Master-42',
           label: 'GitHub',
           position: 'right',
         },
@@ -128,7 +128,7 @@ const config: Config = {
           items: [
             {
               label: 'GitHub',
-              href: 'https://github.com/Aqsa-Memon',
+              href: 'https://github.com/Code-Master-42',
             },
           ],
         },
